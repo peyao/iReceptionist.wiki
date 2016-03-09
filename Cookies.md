@@ -1,5 +1,3 @@
-# Cookies
-
 Cookies are set in the **ROOT/client/auth/scripts/index.js** file.
 
 The following cookies are set:

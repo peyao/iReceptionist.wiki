@@ -1,4 +1,4 @@
-# File Structure
+### Structure
 
     /client
         /app            : Business client application (AngularJS)

@@ -1,5 +1,3 @@
-# Gulp
-
 Gulp is used for both development and deployment.
 
 The default Gulp task:

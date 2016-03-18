@@ -20,5 +20,6 @@ In the Git Workflow, branches are not frequently merged with the master branch. 
 
 * Remember to set the **NPM_CONFIG_PRODUCTION** on Heroku to **false** in order to download the devdependencies in your package.json file.
 
-# Minification
+# What is Minification?
+Minification is the process where Javascript and CSS files are merged all into one file (concatenation) and all the white spaces are removed (uglified). In addition, parameters names may be shortened in order to minimize the number of characters and obfuscate the source code (mangle).
 ## Concatenation and Uglify

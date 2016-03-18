@@ -7,7 +7,7 @@ Dashboard Known Issues:
 * Sometimes when swapping between screens on your laptop the graph will disappear. I have no idea what causes this, but possibly an error in the template. 
 * Due to slow backend/network, most of the workload on load is wrapped in a $scope.continue() which is called once the business list is successfully loaded.
 * Possibly get backend to reformat the analytics object for easier integration with the fields we plot.
-* "Give Promotion" currently has no functionality. 
+* "Give Promotion" under the business's options currently has no functionality. 
 
 Employees Known Issues:
 * Adding employees is in a weird state. There is no GET request for Venkman support staff currently so I think that adding works but I can't verify it on the front end without the GET request. 

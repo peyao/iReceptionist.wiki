@@ -14,6 +14,8 @@ The following services are available:
     * Forgot password -- unsure if it works.
 * BusinessService
     * Handles getting business object based on token, and other business actions.
+* DropZone (as a service)
+    * Creates a new Dropzone with consistent settings -- usage found in drop_zone.js
 * NotificationService
 * SearchService
     * Use this for the search bar.

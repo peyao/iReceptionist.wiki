@@ -11,7 +11,7 @@ To add the employee I used the UserService's addEmployee function needing the na
 
 ##  Edit Employee
 
-**How To: **
+**How To:**
 Click the dropdown caret on the employee widget-> edit button: user can edit employee information once form is valid.These changes include editing name, phone, email, and role (changing a user to manager/employee).
 
 To save employee information, I had to use the UserService's updateEmployee function that needed a name, email, phone, and userId, along with the token. 
@@ -24,7 +24,7 @@ To save employee information, I had to use the UserService's updateEmployee func
 
 ## Delete Employee
 
-**How To: **
+**How To:**
 Click the caret dropdown list->Delete Employee.
 An owner cannot delete himself since that is his company. I used the userService's deleteEmployee function needing the userID. 
 

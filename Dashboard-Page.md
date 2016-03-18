@@ -8,7 +8,7 @@
 * All / Mine filter is not implemented.  The idea was to only show the user's visitors if the form had an employee field.  The employee part of the table is not supposed to show either unless the form contains the employee field.  None of this filtering is implemented
 * Originally there was to be pagination for this table but it was scrapped.  However the backend route was not changed, so the call for filling this table uses a default of 1 page with 500 visitors
 
-###Current Past Visitors Known Issues:
+###Past Visitors Known Issues:
 * Mostly working as expected
 * There was going to be a column sort similar to the VIP side but it was scrapped due to time constraints.
 

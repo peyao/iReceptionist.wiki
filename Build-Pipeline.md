@@ -1,5 +1,5 @@
 # Summary of our Build Pipeline
-In our pipeline setup, whenever a developer creates a pull request on GitHub for their feature branch to be merged with the develop branch, Heroku will automatically create an instance of your feature branch which is made possible by their **review apps** feature. These review apps are on the free tier and act like any ordinary apps, however they will automatically be deleted when the pull request is accepted and merged or closed.
+In our pipeline setup, whenever a developer creates a pull request on GitHub for their feature branch to be merged with the develop branch, Heroku will automatically create an instance of your feature branch which is made possible by their **review apps** feature. These review apps are on the free tier and act like any ordinary apps, however they will automatically be deleted when the pull request is accepted and merged or closed. CodeShip will automatically run build tests on their pull request and post a status on the GitHub pull request page. And, whenever commits to the **develop** branch occur, the corresponding Heroku app will be updated with the latest commit.
 
 ## Instructions for Developers
 1. Do a pull request
@@ -31,7 +31,7 @@ In the Git Workflow, branches are not frequently merged with the master branch. 
 
 
 # Heroku Pipeline
-Heroku has a feature called "Pipeline" where they separate the development, staging and production apps. This allows you to have 3 different apps hosted 
+Heroku has a feature called "Pipeline" where they separate the development, staging and production apps. This allows you to have 3 different apps hosted on Heroku for purposes of separating which app is tested by developers and which one goes out live to customers. The setup is as simple as creating an app on Heroku, instead create a pipeline.
 
 # What is Minification?
 Minification is the process where Javascript and CSS files are merged all into one file (concatenation) and all the white spaces are removed (uglified). In addition, parameters names may be shortened in order to minimize the number of characters and obfuscate the source code (mangle).
@@ -46,6 +46,7 @@ In branch **RBF-149**'s **gulpfile.js** in the root directory, there are 4 gulp 
 Entering **gulp setup** into the terminal will automatically concatenate these minified files.
 
 ### Links for Minications
+* https://medium.com/@dickeyxxx/best-practices-for-building-angular-js-apps-266c1a4a6917#.8gz9nf3fs
 * http://codehangar.io/concatenate-and-minify-javascript-with-gulp/
 * http://stackoverflow.com/questions/28048029/running-a-command-with-gulp-to-start-node-js-server
 * https://scotch.io/tutorials/automate-your-tasks-easily-with-gulp-js

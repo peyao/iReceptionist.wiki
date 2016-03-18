@@ -26,7 +26,7 @@ The purpose of doing this is make your webpage load faster by having visitors do
 
 ## Concatenation and Uglify
 To automate the process of minification, we use Gulp.
-In branch **RBF-149**'s **gulpfile.js** in the root directory, there are 4 gulp tasks that concatenates the minified library files in each of the app's pages (app, auth, checkin, vip). Then, in the **index.html** in each of the app's pages, there will be a single script include. e.g. <script src="dist/dist.js"></script>
+In branch **RBF-149**'s **gulpfile.js** in the root directory, there are 4 gulp tasks that concatenates the minified library files in each of the app's pages (app, auth, checkin, vip). Then, in the **index.html** in each of the app's pages, there will be a single script include. e.g. `<script src="dist/dist.js"></script>`
 
 Entering **gulp setup** into the terminal will automatically concatenate these minified files.
 

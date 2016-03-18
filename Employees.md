@@ -1,6 +1,6 @@
 This page is where you would go to see the employees of your company. Only users that have the privilege to see employees can see this page (Managers and owners) You can invite, create, edit, update, and delete an employee. 
 
-##   Add and Invite an Employee
+###   Add and Invite an Employee
 **How To:**
 Click the Invite Employee button on the top right hand corner of the page->Fill in employee information, and once the form is valid click Invite Employee.
 
@@ -9,7 +9,7 @@ Click the Invite Employee button on the top right hand corner of the page->Fill 
 In order to email this user, I had to use the NotificationService's sendEmail method. This function sends the email to the user to notify them that there is a new account. Parameter needed for this was the user token and email.
 UserService's addEmployee function is needed with the name, phone, and email. 
 
-##  Edit Employee
+###  Edit Employee
 
 **How To:**
 Click the dropdown caret on the employee widget-> edit button: user can edit employee information once form is valid.These changes include editing name, phone, email, and role (changing a user to manager/employee).
@@ -22,7 +22,7 @@ To save employee information, I had to use the UserService's updateEmployee func
  Click the caret dropdown list on the employee widget-> Edit Employee-> click the role dropdown list. 
  UserService's changeRole function needed an ID, role #, and token.
 
-## Delete Employee
+### Delete Employee
 
 **How To:**
 Click the caret dropdown list->Delete Employee.

@@ -1,6 +1,6 @@
 This page is where you would go to see the employees of your company. Only users that have the privilege to see employees can see this page (Managers and owners) You can invite, create, edit, update, and delete an employee. 
 
-##   Add and Invite an employee
+##   Add and Invite an Employee
 **How To:**
 Click the Invite Employee button on the top right hand corner of the page->Fill in employee information, and once the form is valid click Invite Employee.
 

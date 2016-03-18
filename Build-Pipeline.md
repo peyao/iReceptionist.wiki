@@ -30,9 +30,20 @@ In branch **RBF-149**'s **gulpfile.js** in the root directory, there are 4 gulp 
 
 * One thing to note is that concatenation of JS files needs to occur in the order in the index.html files. As a result, I assigned variables containing paths to each of the minified files.
 
-
 Entering **gulp setup** into the terminal will automatically concatenate these minified files.
 
-* Angular Dependency Injection
-https://scotch.io/tutorials/declaring-angularjs-modules-for-minification
-http://timothymartin.azurewebsites.net/angularjs-and-minification/
+### Links for Minications
+* http://codehangar.io/concatenate-and-minify-javascript-with-gulp/
+* http://stackoverflow.com/questions/28048029/running-a-command-with-gulp-to-start-node-js-server
+* https://scotch.io/tutorials/automate-your-tasks-easily-with-gulp-js
+* http://ericlbarnes.com/2014/09/19/setting-gulp-bower-bootstrap-sass-fontawesome/
+* http://andy-carter.com/blog/a-beginners-guide-to-package-manager-bower-and-using-gulp-to-manage-components
+
+## Angular Dependency Injection
+Depending on how the code was developed, Angular Dependency Injection may be needed.
+Read about this under the header, **A Note on Minification** (https://docs.angularjs.org/tutorial/step_05).
+There modules (gulp-ngAnnotate) that help automate this process.
+
+### Links for Dependency Injections
+* https://scotch.io/tutorials/declaring-angularjs-modules-for-minification
+* http://timothymartin.azurewebsites.net/angularjs-and-minification/

@@ -10,7 +10,7 @@
 
 ###Past Visitors Known Issues:
 * Mostly working as expected
-* There was going to be a column sort similar to the VIP side but it was scrapped due to time constraints.
+* There is meant to be a column sort similar to the VIP side but it was scrapped due to time constraints.
 
 ###Analytics Known Issues: 
 * Analytics Route (analytics/visitors) exists but is not set up to display on the graph.  The data currently showing is fake and will be showing even when a brand new visitor is created.

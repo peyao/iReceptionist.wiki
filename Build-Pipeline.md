@@ -16,6 +16,8 @@ CodeShip will run setup tasks such as `npm install` to make sure it downloads al
 
 
 # What is Continuous Deployment?
+In the Git Workflow, branches are not frequently merged with the master branch. However, whenever they occur, companies would like for those updates to be immediately hosted live on their websites. This is where Continuous Deployment comes in. Services such as CodeShip will automatically upload the latest commit in your master branch, for example, to your Heroku instance, AWS server, etc. As a result, there will be real-time changes to your hosted app as soon as the commits occur. This saves time for the developer and automates the process of having to manually pulling the code and running the updated app.
+
 * Remember to set the **NPM_CONFIG_PRODUCTION** on Heroku to **false** in order to download the devdependencies in your package.json file.
 
 # Minification

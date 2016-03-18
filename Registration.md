@@ -13,7 +13,7 @@ Employees may be added at this point. You must fill out all information if you w
 
 
 
-**## Functionality:**
+## **Functionality:**
 Creating an account at the moment is fully functional and requires you to go through the first two pages of registration before you can move on in the next steps. A user will need to fill out their own information: email, full name, phone number, and make a password as well as accept the terms below before he/she can create their business. The business page requires a business email and a phone number and also asks what type of business they are. The theme page is optional and the add employee option is optional unless you start to fill out the form. If you add a name into the last page you have to finish the form to continue, or otherwise delete the name in the first field to create the account. Once these steps are finished, you can skip the next two steps which are uploading custom themes for avatars and backgrounds and adding employees. A progress bar on top guides you and tells the user how many steps are left in the registration process.
 
 

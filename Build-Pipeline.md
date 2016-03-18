@@ -1,7 +1,11 @@
-# What is Continuous Integration?
-Following the Git Workflow, there will be individual developer **_feature_** branches, the _**develop**_ branch, and the _**master**_ branch. In our pipeline setup, whenever a developer 
+# Summary of our Build Pipeline
+In our pipeline setup, whenever a developer creates a pull request on GitHub for their feature branch to be merged with the develop branch, Heroku will automatically create an instance of your feature branch which is made possible by their **review apps** feature. These review apps are on the free tier and act like any ordinary apps, however they will automatically be deleted when the pull request is accepted and merged or closed.
 
-## CodeShip vs Travis CI vs Circle CI
+# What is Continuous Integration?
+Following the Git Workflow, there will be individual developer **_feature_** branches, the _**develop**_ branch, and the _**master**_ branch. Ideally, the feature branches should be tested thoroughly for any bugs. Then, when a pull request is created by the developer, a Continuous Integration service such as CodeShip will pull that code, install the node dependency modules and perform the types you have developed. Then, it will show a build success or failure in CodeShip, within the GitHub pull request page for that branch and send Slack notifications if you set that up. So, continuous integration is for making sure that code from the feature branches do not break the production code. It is simply a fail-safe protocol to ensure that code is properly tested before it is merged into code that is seen by the customers.
+
+## Which Continuous Integration service should I choose?
+### CodeShip vs Travis CI vs Circle CI
 Read all about them here:
 * http://stackshare.io/stackups/travis-ci-vs-codeship-vs-circleci
 * https://strongloop.com/strongblog/node-js-travis-circle-codeship-compare/

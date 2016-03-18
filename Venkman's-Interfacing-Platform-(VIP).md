@@ -11,3 +11,6 @@ Dashboard Known Issues:
 Employees Known Issues:
 * Adding employees is in a weird state. There is no GET request for Venkman support staff currently so I think that adding works but I can't verify it on the front end without the GET request. 
 * Basically a copy and paste of app/employees besides some small changes in the POST for adding employees.
+
+Cookie Issues:
+* Venkman's cookie is a little strange as it does not have a business and on some devices you have to delete your cookies to log in on a regular business account after logging in to Venkman's account.

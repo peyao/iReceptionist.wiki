@@ -27,6 +27,7 @@ To save employee information, I had to use the UserService's updateEmployee func
 **How To:**
 Click the caret dropdown list->Delete Employee.
 An owner cannot delete himself since that is his company. UserService's deleteEmployee function and their  userID is needed.
-## List of Employees
+
+### List of Employees
 
 Each individual employee has it's own widget including their name, phone number, avatar, and email. I used the UserService's getEmployeeList function needing the token for authentication. After each edit/delete/invite function, this method is called to update the list of employees. 

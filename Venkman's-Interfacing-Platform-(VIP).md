@@ -1,3 +1,7 @@
+To log into VIP, just use the following account:
+
+    venkman@gmail.com:venkman
+
 Most of the page is functional however much of the analytics are faked at this point.
 
 All methods have commenting and anytime data is faked there is comments to signify that it is faked.

@@ -9,10 +9,8 @@ The following cookies are set:
 The cookies are applied to certain paths based on the user role.
 
 * Venkman: Cookies applied to /vip
-    * No *business* object in cookies.
 * Business: Cookies applied to /app
 * Regardless of role: Cookies applied to /auth
-
 
 ### What are the cookies used for?
 

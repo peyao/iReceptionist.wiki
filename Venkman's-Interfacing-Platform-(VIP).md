@@ -8,6 +8,7 @@ Dashboard Known Issues:
 * Due to slow backend/network, most of the workload on load is wrapped in a $scope.continue() which is called once the business list is successfully loaded.
 * Possibly get backend to reformat the analytics object for easier integration with the fields we plot.
 * "Give Promotion" under the business's options currently has no functionality. 
+* "Conversion Rate" on pie chart currently is just hard-coded in.
 
 Employees Known Issues:
 * Adding employees is in a weird state. There is no GET request for Venkman support staff currently so I think that adding works but I can't verify it on the front end without the GET request. 

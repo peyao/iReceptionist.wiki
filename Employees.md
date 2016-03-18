@@ -7,7 +7,7 @@ Click the Invite Employee button on the top right hand corner of the page->Fill 
  This prompts two functions: it adds the employee into the employee list and it also emails that employee to prompt that user to login using that account. This account uses the employee email to register, and defaults the password to HelloWorld. The email then sends a link to the login page and the new employee needs to change their password. 
 
 In order to email this user, I had to use the NotificationService's sendEmail method. This function sends the email to the user to notify them that there is a new account. Parameter needed for this was the user token and email.
-To add the employee I used the UserService's addEmployee function needing the name, phone, and email. 
+UserService's addEmployee function is needed with the name, phone, and email. 
 
 ##  Edit Employee
 
@@ -20,14 +20,13 @@ To save employee information, I had to use the UserService's updateEmployee func
 
 **How To:**
  Click the caret dropdown list on the employee widget-> Edit Employee-> click the role dropdown list. 
- I had to use UserService's changeRole function needing an ID, role #, and token.
+ UserService's changeRole function needed an ID, role #, and token.
 
 ## Delete Employee
 
 **How To:**
 Click the caret dropdown list->Delete Employee.
-An owner cannot delete himself since that is his company. I used the userService's deleteEmployee function needing the userID. 
-
+An owner cannot delete himself since that is his company. UserService's deleteEmployee function and their  userID is needed.
 ## List of Employees
 
 Each individual employee has it's own widget including their name, phone number, avatar, and email. I used the UserService's getEmployeeList function needing the token for authentication. After each edit/delete/invite function, this method is called to update the list of employees. 

@@ -61,3 +61,6 @@ There modules (gulp-ngAnnotate) that help automate this process.
 ### Links for Dependency Injections
 * https://scotch.io/tutorials/declaring-angularjs-modules-for-minification
 * http://timothymartin.azurewebsites.net/angularjs-and-minification/
+
+# Todo for future development
+* Automate minification of non-library Javascript files and inclusion in index.html files.

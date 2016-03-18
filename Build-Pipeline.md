@@ -5,7 +5,7 @@ In our pipeline setup, whenever a developer creates a pull request on GitHub for
 1. Do a pull request
 2. CodeShip build status will be shown on pull request page
 3. Review app on Heroku will be automatically created for testing and debugging purposes with other developers
-3.1 Link to review app will be shown on pull request page
+* Link to review app will be shown on pull request page
 4. After thorough testing of request, code is merged
 5. Review app is automatically closed
 
